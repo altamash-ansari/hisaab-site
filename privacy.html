@@ -15,7 +15,7 @@ a{color:#0b1f4b}
 </style>
 </head>
 <body>
-<header><div><h1>Hisaab privacy policy</h1><p>Last updated: 26 December 2026 (account email note added)</p></div></header>
+<header><div><h1>Hisaab privacy policy</h1><p>Last updated: 27 December 2026 (Firebase settings wording)</p></div></header>
 <main>
 <p>Hisaab is an Android app for personal money tracking. This page explains what the app does with your information. In short: your money records stay on your phone, and we run no server that receives them.</p>
 
@@ -29,10 +29,10 @@ a{color:#0b1f4b}
 <h2>Other contacts the app makes</h2>
 <ul>
 <li><strong>Rate source:</strong> when you open the app it may fetch gold and exchange rates from a free public source. The request is an ordinary web request and contains none of your data; like any web request, it reveals your network address to that source.</li>
-<li><strong>Firebase Remote Config (Google):</strong> the app reads a few settings from us, such as the oldest app version we support and the download link for updates. This service sees an installation ID that Firebase gives each install, plus standard technical information such as the app version and device type. It sees none of your money records.</li>
+<li><strong>Firebase Remote Config (Google):</strong> the app fetches a few app settings from Google Firebase: the oldest app version we support, an update message, a download link for updates and a fallback gold rate. Firebase creates a random installation ID on your phone for this. The ID is not linked to you, and the service also sees standard technical information such as the app version and device type. It sees none of your money records.</li>
 <li><strong>Google sign-in and Google Drive</strong>, as described above, only if you use backup.</li>
 </ul>
-<p>The app has no advertising and no analytics, and it does not sell or share your data.</p>
+<p>The app has no advertising, no analytics and no crash reporting, and it does not sell or share your data.</p>
 
 <h2>Reminders</h2>
 <p>Reminders are created on your phone. A reminder shows the name of the bill, the paying account and whether the balance covers it. It never shows an amount. If you turn on app lock, it shows only the item name.</p>
